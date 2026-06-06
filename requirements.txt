@@ -1,0 +1,12 @@
+streamlit
+nltk
+pandas
+numpy
+scikit-learn
+lightgbm
+xgboost
+matplotlib
+seaborn
+sentence-transformers
+joblib
+google-generativeai 
